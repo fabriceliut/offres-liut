@@ -126,7 +126,7 @@ export default function OfferPlaceNette() {
           <Container className="relative z-10">
             <div className="max-w-3xl mx-auto text-center">
               <motion.div custom={0} variants={fadeUp} initial="hidden" animate="visible" className="mb-6">
-                <IndexLabel text="OFFRE D'ENTRÉE — PME & PMI de 15 à 50 personnes" />
+                <IndexLabel text="OFFRE D'ENTRÉE — ENTREPRISES DE 5–100 PERSONNES" />
               </motion.div>
               <motion.h1 custom={1} variants={fadeUp} initial="hidden" animate="visible" className="mb-5" style={{ color: 'var(--text)' }}>
                 Faire <span style={{ color: 'var(--primary)' }}>place nette</span>

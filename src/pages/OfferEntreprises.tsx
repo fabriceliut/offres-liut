@@ -171,7 +171,7 @@ export default function OfferEntreprises() {
               </motion.div>
 
               <motion.p custom={4} variants={fadeUp} initial="hidden" animate="visible" className="mt-6" style={{ fontSize: '0.78rem', color: 'var(--muted)', opacity: 0.6 }}>
-                *Retour moyen observé sur les missions de structuration d'entreprises de 10 à 90 salariés
+                *Retour moyen observé sur un échantillon de missions de structuration passées. Il ne constitue pas une garantie de résultat.
               </motion.p>
               <p className="mt-4" style={{ fontSize: '0.85rem', color: 'var(--primary)', fontWeight: 600 }}>
                 Tarif du programme : sur cadrage, selon le périmètre retenu.
