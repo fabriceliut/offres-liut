@@ -86,7 +86,7 @@ export default function OfferPMI() {
               </div>
 
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl">
-                {[['+150', 'organisations accompagnées'], ['+15 ans', 'de terrain'], ['10–90', 'salariés'], ['x4,5', 'retour moyen observé']].map(([value, label]) => (
+                {[['+150', 'organisations accompagnées'], ['+15 ans', 'de terrain'], ['5–100', 'personnes par entreprise'], ['x4,5', 'retour moyen observé']].map(([value, label]) => (
                   <div key={value} className="card-base p-4" style={{ background: 'rgba(13,13,20,0.7)' }}>
                     <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.35rem', fontWeight: 700, color: 'var(--primary)' }}>{value}</div>
                     <div style={{ marginTop: '4px', color: 'var(--muted)', fontSize: '0.74rem', lineHeight: 1.35 }}>{label}</div>

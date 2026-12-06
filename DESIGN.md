@@ -10,7 +10,7 @@
 
 **Rôle** : intervenir sur le terrain, comprendre les flux et le travail réel, puis construire et tester des changements avec la direction et les équipes. La promesse est opérationnelle, pas celle d'un audit qui s'arrête à un rapport.
 
-**Public** : dirigeants de PME et PMI françaises. Les offres couvrent plusieurs tailles : 10–90 salariés pour l'accompagnement principal, 15–50 pour l'offre d'entrée « Faire place nette ».
+**Public** : dirigeants de PME et PMI françaises. Les offres couvrent plusieurs tailles : entreprises de 5 à 100 personnes pour l'accompagnement principal, 15–50 pour l'offre d'entrée « Faire place nette ».
 
 **Preuves utilisées sur le site** : plus de 15 ans de terrain, plus de 150 organisations accompagnées, retour moyen observé x4,5, ainsi que des résultats de missions précisés par contexte. Ces chiffres sont des résultats observés, pas une garantie attachée à chaque offre.
 

@@ -14,7 +14,7 @@ const fadeUp: Variants = {
 const STATS = [
   { value: '+150', label: 'organisations accompagnées' },
   { value: '+15 ans', label: 'de terrain' },
-  { value: '10–90', label: 'salariés' },
+  { value: '5–100', label: 'personnes par entreprise' },
   { value: 'x4,5', label: 'retour moyen observé' },
 ];
 

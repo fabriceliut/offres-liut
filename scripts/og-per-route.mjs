@@ -24,7 +24,7 @@ const routes = [
   {
     dir: 'entreprises',
     title: 'Entreprises — Fabrice Liut | 10 jours terrain, résultats mesurés',
-    description: '10 jours de travail effectif, 6 mois d\'accompagnement terrain. Design organisationnel pour PME & PMI 10–90 salariés. Retour x4,5 observé.',
+    description: '10 jours de travail effectif, 6 mois d\'accompagnement terrain. Design organisationnel pour les entreprises de 5 à 100 personnes. Retour x4,5 observé.',
     url: 'https://offres.liut.me/entreprises',
     image: 'https://offres.liut.me/og-entreprises.png',
     twitterTitle: 'Entreprises — 10 jours terrain, résultats mesurés',
