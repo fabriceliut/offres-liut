@@ -50,7 +50,7 @@ const LAYERS = [
     num: '04',
     label: 'ACCÉLÉRER',
     title: 'Intégration IA',
-    desc: 'L’IA s’intègre dans vos flux existants pour réduire le bruit et amplifier ce qui fonctionne.',
+    desc: 'L’IA trouve sa place dans votre équipe et vos outils, là où elle facilite le travail.',
     to: '/ia',
   },
 ];
