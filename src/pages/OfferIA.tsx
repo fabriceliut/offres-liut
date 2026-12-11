@@ -19,53 +19,53 @@ const fadeUp: Variants = {
 const WHY_ME = [
   {
     icon: '⚡',
-    title: '40h d\'essais → 1h de diagnostic',
-    desc: "J'identifie vite le bon maillon et j'y injecte la bonne solution.",
+    title: 'Comprendre avant d’intégrer',
+    desc: "Je regarde comment le travail circule, ce que vos équipes savent déjà faire et où une aide serait bienvenue.",
   },
   {
     icon: '🔄',
-    title: 'Veille permanente',
-    desc: "Dès qu'une évolution concerne votre secteur, je l'adapte à votre structure.",
+    title: 'Donner un rôle clair à l’IA',
+    desc: "On définit ce qu’elle prépare, les informations dont elle a besoin, ses limites et ce qui reste à valider par une personne.",
   },
   {
     icon: '🔒',
-    title: 'Sécurité',
-    desc: "Vos données protégées, vos flux fiables, dès l'intégration.",
+    title: 'Construire pour que ça dure',
+    desc: "Je mets en place avec vos équipes, dans votre environnement, puis je transmets pour que les usages puissent vivre sans dépendre de moi.",
   },
 ];
 
 const PERFORMANCE = [
-  { title: 'Fin des tâches répétitives', desc: "Automatisation des tâches à faible valeur. Vos équipes se concentrent sur ce qui compte." },
-  { title: 'Décisions augmentées', desc: "Analyse de vos données en temps réel. Moins d'intuition, plus de lucidité." },
-  { title: 'Workflows autonomes', desc: "Des flux qui tournent tout seuls. Moins d'interventions manuelles." },
+  { title: 'Après un rendez-vous', desc: 'L’IA prépare une synthèse et propose les prochaines actions. La personne concernée vérifie et décide de la suite.' },
+  { title: 'Quand une question revient', desc: 'L’IA aide à retrouver une information dans les ressources choisies par l’équipe. La réponse reste à vérifier selon le contexte.' },
+  { title: 'Avant une décision', desc: 'L’IA rassemble les éléments disponibles. Le dirigeant ou l’équipe garde le jugement et l’arbitrage.' },
 ];
 
 const QVT = [
-  { title: 'Moins de charge mentale', desc: "L'IA gère le bruit — tris, résumés, rappels. Vos équipes se concentrent sur leur zone de génie." },
-  { title: "Moins d'erreurs", desc: "Moins de stress lié aux oublis. Les machines sont meilleures que nous pour ça." },
-  { title: '1 à 2h récupérées par jour', desc: "Du répit et de la créativité rendus à vos collaborateurs. Chaque jour." },
+  { title: 'Moins de charge de préparation', desc: 'Moins de temps passé à rassembler ce qui existe déjà.' },
+  { title: 'Plus de place pour le discernement', desc: 'Les personnes se concentrent sur leur connaissance du métier, leur jugement et leur relation aux autres.' },
+  { title: 'Des usages qu’on s’approprie', desc: 'L’équipe participe aux choix, teste et fait évoluer les usages selon ses besoins.' },
 ];
 
 const STEPS = [
   {
     num: '01',
-    title: 'Diagnostic "Flux & Valeur"',
-    desc: "J'analyse votre quotidien pour trouver où l'IA apporte un ROI immédiat. On ne touche qu'à ce qui a de la valeur.",
+    title: 'Comprendre le travail',
+    desc: "On échange sur vos objectifs, vos pratiques et les personnes concernées. On repère les usages qui méritent d’être explorés.",
   },
   {
     num: '02',
-    title: 'Intégration sur-mesure',
-    desc: "Mise en place de solutions connectées à vos outils actuels. Pas de migration, pas de révolution.",
+    title: 'Choisir et mettre en place',
+    desc: "On choisit un premier usage et on l’intègre à votre environnement, en clarifiant les accès, les données et les points de validation.",
   },
   {
     num: '03',
-    title: 'Formation des équipes',
-    desc: "Je ne pose pas des outils et je pars. Je forme vos collaborateurs pour qu'ils s'en servent au quotidien.",
+    title: 'Tester avec l’équipe',
+    desc: "Les personnes concernées essaient sur des situations réelles. On regarde ce qui aide, ce qui manque et ce qui doit rester humain.",
   },
   {
     num: '04',
-    title: 'Suivi & évolution',
-    desc: "L'IA bouge vite. On ajuste vos systèmes au fil des avancées. Votre intégration reste à jour.",
+    title: 'Transmettre et faire évoluer',
+    desc: "Je vous aide à prendre la main. On ajuste ensuite si les besoins ou les outils évoluent.",
   },
 ];
 
@@ -76,16 +76,16 @@ const METRICS = [
 ];
 
 const DIAGNOSTIC_INCLUDES = [
-  'Interview 45 min enregistrée — vos workflows, vos mots',
-  'Analyse IA de la transcription — les 5–7 leviers prioritaires',
+  'Entretien de 45 min enregistré — vos pratiques, vos besoins, vos mots',
+  'Analyse IA de la transcription — 5–7 leviers à explorer et prioriser',
   "Rapport livré : matrice Impact/Effort + outils recommandés + plan quick wins 4 jours",
-  'Call de restitution 30 min — on aligne, on priorise',
+  'Échange de restitution de 30 min — on priorise et on choisit la suite',
 ];
 
 const LADDER = [
-  { num: '01', title: 'Diagnostic', desc: 'On cartographie les leviers.' },
-  { num: '02', title: 'Intégration', desc: 'On les met en place.' },
-  { num: '03', title: 'Autonomie', desc: 'Vos équipes volent de leurs propres ailes.' },
+  { num: '01', title: 'Diagnostic', desc: 'On repère et priorise les usages.' },
+  { num: '02', title: 'Intégration', desc: 'On met en place avec l’équipe.' },
+  { num: '03', title: 'Autonomie', desc: 'Vos équipes prennent la main.' },
 ];
 
 export default function OfferIA() {
@@ -136,7 +136,7 @@ export default function OfferIA() {
               </motion.h1>
 
               <motion.p custom={2} variants={fadeUp} initial="hidden" animate="visible" className="text-lg mb-4 max-w-xl mx-auto" style={{ color: 'var(--muted)' }}>
-                Mettez l'intelligence artificielle là où elle crée de la valeur — et là où elle vous rend du temps.
+                Je vous aide à intégrer l’IA là où elle facilite vraiment le travail : dans vos outils, avec vos équipes, au service de ce que vous voulez construire.
               </motion.p>
 
               <OfferCrossNav current="ia" />
@@ -155,7 +155,7 @@ export default function OfferIA() {
                 transition={{ duration: 0.5 }}
                 className="mb-4"
               >
-                <IndexLabel text="CONSTAT — L'opportunité de l'IA" />
+                <IndexLabel text="CONSTAT — L’opportunité de l’IA" />
               </motion.div>
 
               <motion.h2
@@ -166,8 +166,8 @@ export default function OfferIA() {
                 className="mb-4"
                 style={{ color: 'var(--text)' }}
               >
-                L'IA bien placée{' '}
-                <span style={{ color: 'var(--primary)' }}>vous rend du temps.</span>
+                L’IA peut trouver sa place{' '}
+                <span style={{ color: 'var(--primary)' }}>dans votre équipe.</span>
               </motion.h2>
 
               <motion.p
@@ -178,9 +178,10 @@ export default function OfferIA() {
                 className="mb-8"
                 style={{ color: 'var(--muted)', fontSize: '0.95rem', lineHeight: 1.7 }}
               >
-                L'IA est devenue un standard. La vraie différence, ce n'est pas d'en mettre partout
-                — c'est de la placer juste. Mon rôle : vous amener droit à ce qui crée de la valeur,
-                sans le bricolage qui épuise et sans l'IA-gadget qui complexifie.
+                Votre entreprise a ses façons de travailler, ses outils, ses savoir-faire. L’enjeu n’est pas
+                d’ajouter de l’IA partout : c’est de comprendre où elle peut être utile, à qui et dans quelles conditions.
+                Ensemble, on repère les bons moments pour lui confier une partie du travail. Vos équipes gardent
+                la maîtrise ; l’IA les aide à préparer, retrouver, organiser ou transmettre ce qui compte.
               </motion.p>
 
               <motion.div
@@ -192,8 +193,8 @@ export default function OfferIA() {
                 style={{ borderLeft: '3px solid var(--success)' }}
               >
                 <p style={{ fontSize: '0.95rem', color: 'var(--muted)', lineHeight: 1.7 }}>
-                  <strong style={{ color: 'var(--text)' }}>Mon approche :</strong> vous amener droit à ce qui crée de la valeur.
-                  On identifie ensemble où ça a de l'impact — et on ne touche qu'à ça.
+                  <strong style={{ color: 'var(--text)' }}>Mon approche :</strong> partir du travail réel, choisir un premier usage utile,
+                  le mettre en place avec les personnes concernées — puis l’ajuster à l’usage.
                 </p>
               </motion.div>
             </div>
@@ -211,7 +212,7 @@ export default function OfferIA() {
                 transition={{ duration: 0.5 }}
                 className="mb-4"
               >
-                <IndexLabel text="EXPERTISE — Pourquoi un intégrateur" />
+                <IndexLabel text="EXPERTISE — Une place utile dans votre équipe" />
               </motion.div>
 
               <motion.h2
@@ -222,8 +223,8 @@ export default function OfferIA() {
                 className="mb-8"
                 style={{ color: 'var(--text)' }}
               >
-                Je ne vends pas un outil.{' '}
-              <span style={{ color: 'var(--primary)' }}>Je vous montre où ça crée de la valeur.</span>
+                Je ne commence pas par un outil.{' '}
+              <span style={{ color: 'var(--primary)' }}>Je commence par votre équipe.</span>
               </motion.h2>
 
               <div className="flex flex-col gap-4">
@@ -260,7 +261,7 @@ export default function OfferIA() {
                 transition={{ duration: 0.5 }}
                 className="mb-4"
               >
-                <IndexLabel text="PROMESSE — Performance & Qualité de Vie" />
+                <IndexLabel text="PROMESSE — Le travail et l’équipe" />
               </motion.div>
 
               <motion.h2
@@ -271,8 +272,8 @@ export default function OfferIA() {
                 className="mb-4"
                 style={{ color: 'var(--text)' }}
               >
-                L'IA n'est pas là pour remplacer l'humain.{' '}
-                <span style={{ color: 'var(--primary)' }}>Elle lui rend son temps de cerveau.</span>
+                Du temps retrouvé.{' '}
+                <span style={{ color: 'var(--primary)' }}>Un travail qui circule mieux.</span>
               </motion.h2>
 
               <motion.p
@@ -283,14 +284,14 @@ export default function OfferIA() {
                 className="mb-10"
                 style={{ color: 'var(--muted)', fontSize: '0.95rem', lineHeight: 1.7 }}
               >
-                Deux axes. Les deux comptent autant.
+                L’IA ne décide pas à la place de votre équipe. Elle peut l’aider à mieux voir, préparer et avancer.
               </motion.p>
 
               <div className="grid md:grid-cols-2 gap-8">
                 {/* Performance */}
                 <div>
                   <h3 className="mb-4 flex items-center gap-2" style={{ color: 'var(--primary)', fontSize: '1.05rem' }}>
-                    🚀 Performance
+                    🚀 En pratique — exemples illustratifs
                   </h3>
                   <div className="flex flex-col gap-3">
                     {PERFORMANCE.map((item, i) => (
@@ -313,7 +314,7 @@ export default function OfferIA() {
                 {/* QVT */}
                 <div>
                   <h3 className="mb-4 flex items-center gap-2" style={{ color: 'var(--success)', fontSize: '1.05rem' }}>
-                    🌱 Qualité de Vie au Travail
+                    🌱 Pour l’équipe
                   </h3>
                   <div className="flex flex-col gap-3">
                     {QVT.map((item, i) => (
@@ -348,14 +349,14 @@ export default function OfferIA() {
               className="max-w-2xl mx-auto"
             >
               <div className="mb-4">
-                <IndexLabel text="MÉTHODE — Approche chirurgicale" />
+                <IndexLabel text="MÉTHODE — À la bonne place" />
               </div>
               <h2 className="mb-4" style={{ color: 'var(--text)' }}>
-                Pas de déploiement massif.{' '}
-                <span style={{ color: 'var(--primary)' }}>On est chirurgical.</span>
+                On commence là{' '}
+                <span style={{ color: 'var(--primary)' }}>où ça fait sens.</span>
               </h2>
               <p className="mb-8" style={{ color: 'var(--muted)', fontSize: '0.95rem', lineHeight: 1.7 }}>
-                On touche uniquement là où ça crée de la valeur. Le reste, on n'y touche pas.
+                Un usage ponctuel, une aide dans un flux existant ou, si c’est pertinent, un agent IA avec un rôle défini : on choisit la solution adaptée à votre équipe.
               </p>
 
               <div className="flex flex-col gap-4">
@@ -438,13 +439,13 @@ export default function OfferIA() {
                 <span style={{ color: 'var(--primary)' }}>45 minutes.</span>
               </h2>
               <p className="mb-12" style={{ color: 'var(--muted)', fontSize: '1rem', lineHeight: 1.7 }}>
-                Vous me dites où vous voulez gagner du temps. Je vous dis où l'IA peut aider.
-                On décide après.
+                Vous me racontez votre contexte et ce que vous aimeriez rendre possible. Je vous partage un premier regard
+                sur la place que l’IA pourrait prendre dans votre travail. On voit ensuite si un diagnostic est utile.
               </p>
 
               {/* Deliverables card */}
               <div className="mb-12 text-left rounded-2xl p-7" style={{ background: 'var(--surface2)', border: '1px solid var(--border-strong)' }}>
-                <p className="mb-5" style={{ color: 'var(--text)', fontWeight: 700, fontSize: '0.78rem', letterSpacing: '0.07em', textTransform: 'uppercase' }}>Ce que vous obtenez</p>
+                <p className="mb-5" style={{ color: 'var(--text)', fontWeight: 700, fontSize: '0.78rem', letterSpacing: '0.07em', textTransform: 'uppercase' }}>Si l’on poursuit : Diagnostic Flux & IA</p>
                 <ul className="flex flex-col gap-4">
                   {DIAGNOSTIC_INCLUDES.map((item, i) => (
                     <li key={i} className="flex items-start gap-3" style={{ color: 'var(--muted)', fontSize: '0.9rem', lineHeight: 1.65 }}>
@@ -455,7 +456,7 @@ export default function OfferIA() {
                 </ul>
                 <div className="mt-7 pt-6" style={{ borderTop: '1px solid var(--border)' }}>
                   <span style={{ fontSize: '1.35rem', fontWeight: 700, color: 'var(--text)', fontFamily: 'var(--font-heading)', whiteSpace: 'nowrap' }}>990 €</span>
-                  <span style={{ fontSize: '0.85rem', color: 'var(--muted)', marginLeft: '8px' }}>— imputable sur l'intégration si on continue ensemble.</span>
+                  <span style={{ fontSize: '0.85rem', color: 'var(--muted)', marginLeft: '8px' }}>— pour le diagnostic, imputable sur l’intégration si on continue ensemble.</span>
                 </div>
               </div>
 
