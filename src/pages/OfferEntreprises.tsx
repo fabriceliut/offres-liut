@@ -206,7 +206,7 @@ export default function OfferEntreprises() {
                   <br />PME IT, 90 personnes : +12% de temps facturable, −12% de délais.
                 </p>
                 <p style={{ color: 'var(--success)', fontSize: '0.95rem', fontWeight: 600, marginTop: '12px' }}>
-                  BDR Therma : un process terrain passé de 48h à 20 minutes.
+                  BDR Thermea : un process terrain passé de 48h à 20 minutes.
                 </p>
               </div>
 

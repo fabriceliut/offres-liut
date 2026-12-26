@@ -14,11 +14,11 @@ const base = readFileSync(join(DIST, 'index.html'), 'utf-8');
 const routes = [
   {
     dir: 'entrepreneurs',
-    title: 'Pilotage Dirigeant — Fabrice Liut | Pilotez votre PME depuis la hauteur',
+    title: 'Cockpit Dirigeant — Fabrice Liut | Pilotez votre PME depuis la hauteur',
     description: 'Le système de pilotage des dirigeants qui veulent voir clair, décider vite et déléguer sereinement. Sur Notion. 6–8h récupérées/semaine.',
     url: 'https://offres.liut.me/entrepreneurs',
     image: 'https://offres.liut.me/og-entrepreneurs.png',
-    twitterTitle: 'Pilotage Dirigeant — Pilotez depuis la hauteur',
+    twitterTitle: 'Cockpit Dirigeant — Pilotez depuis la hauteur',
     twitterDesc: 'Voir clair, décider vite, déléguer sereinement. 6–8h récupérées/semaine.',
   },
   {

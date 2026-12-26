@@ -11,7 +11,7 @@ const CAL = 'https://cal.com/fabrice-liut/45-min-meeting?overlayCalendar=true';
 const STATS = [
   { value: '+3 185 h', label: 'rendues / an à un client' },
   { value: 'x4,5', label: 'retour moyen observé' },
-  { value: '48h → 20min', label: 'un délai clé, BDR Therma' },
+  { value: '48h → 20min', label: 'un délai clé, BDR Thermea' },
   { value: '+150', label: 'organisations · 15 ans' },
 ];
 
@@ -23,7 +23,7 @@ const PAINS = [
 
 const OFFRES = [
   {
-    step: "Palier 1 · La porte d'entrée",
+    step: "Palier 1 · La mission de valeur",
     title: 'Diagnostic Flux & Leviers',
     featured: true,
     promise: 'Vos flux cartographiés et les 3 leviers qui rendent le plus de temps — chiffrés, priorisés, prêts à décider.',
@@ -59,7 +59,7 @@ const STEPS = [
 ];
 
 const TESTIMONIALS = [
-  { quote: "Un process terrain passé de 48h à 20 minutes par intervention. Fabrice a compris nos flux en 2 jours et a simplifié ce qui nous bloquait depuis des mois.", who: 'BDR Therma · Industrie thermique' },
+  { quote: "Un process terrain passé de 48h à 20 minutes par intervention. Fabrice a compris nos flux en 2 jours et a simplifié ce qui nous bloquait depuis des mois.", who: 'BDR Thermea · Industrie thermique' },
   { quote: "+3 185 heures récupérées par an en simplifiant la coordination. L'investissement a été remboursé 4,5 fois.", who: 'Dirigeant · PME de services, 30 personnes' },
   { quote: "+12% de temps facturable, −12% de délais, turn-over en baisse. On a clarifié les rôles et fluidifié le fonctionnement entre les équipes.", who: 'Direction · PME IT, 90 personnes' },
 ];

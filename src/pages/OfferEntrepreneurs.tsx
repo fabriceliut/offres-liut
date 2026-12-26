@@ -71,7 +71,7 @@ export default function OfferEntrepreneurs() {
           <Container className="relative z-10">
             <div className="max-w-3xl mx-auto text-center">
               <motion.div custom={0} variants={fadeUp} initial="hidden" animate="visible" className="mb-6">
-                <IndexLabel text="PROGRAMME — Pilotage Dirigeant" />
+                <IndexLabel text="PROGRAMME — Cockpit Dirigeant" />
               </motion.div>
 
               <motion.h1 custom={1} variants={fadeUp} initial="hidden" animate="visible" className="mb-5" style={{ color: 'var(--text)' }}>

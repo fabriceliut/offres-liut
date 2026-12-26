@@ -128,8 +128,8 @@ export default function DirigeantSection() {
               </div>
               <div className="hidden sm:block" style={{ width: '1px', background: 'var(--border)', alignSelf: 'stretch' }} aria-hidden="true" />
               <div className="text-center">
-                <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--success)' }}>13 000€</div>
-                <div style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>investissement</div>
+                <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--primary)' }}>Sur cadrage</div>
+                <div style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>investissement, chiffré à la valeur</div>
               </div>
             </div>
             <Link
@@ -137,8 +137,8 @@ export default function DirigeantSection() {
               className="btn-primary"
               style={{ fontSize: '0.95rem', padding: '14px 28px' }}
             >
-              <span className="hidden sm:inline">Découvrir l'offre Pilotage Dirigeant</span>
-              <span className="sm:hidden">Offre Pilotage Dirigeant</span>
+              <span className="hidden sm:inline">Découvrir l'offre Cockpit Dirigeant</span>
+              <span className="sm:hidden">Offre Cockpit Dirigeant</span>
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>
