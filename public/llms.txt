@@ -14,14 +14,14 @@ Basé à Lyon. +15 ans de terrain. +150 organisations accompagnées. Retour moye
 
 - [Design Organisationnel pour PME & PMI](https://offres.liut.me/) : restructuration, flux, coordination, croissance des entreprises de 5–100 personnes
 - [Offre Entreprises](https://offres.liut.me/entreprises) : 10 jours sur 6 mois, immersion + co-construction terrain
-- [Pilotage Dirigeant](https://offres.liut.me/entrepreneurs) : cockpit Notion en 6 mois, 13 000€, récupère 6-8h/semaine
+- [Cockpit Dirigeant](https://offres.liut.me/entrepreneurs) : cockpit Notion en 6 mois, sur cadrage, récupère 6-8h/semaine
 - [Intégration IA](https://offres.liut.me/ia) : IA chirurgicale sur outils existants, sans migration massive
 - [Diagnostic Flux & Leviers](https://offres.liut.me/diagnostic) : diagnostic organisationnel chiffré, puis déploiement des leviers en 6 mois
 - [Faire place nette](https://offres.liut.me/place-nette) : offre d'entrée de 3 semaines pour identifier et mettre en pratique un premier changement, forfait fixe de 3 400 € HT
 
 ## Résultats concrets
 
-- BDR Therma : process terrain passé de 48h à 20 min/intervention
+- BDR Thermea : process terrain passé de 48h à 20 min/intervention
 - PME services (30 pers.) : +3 185 heures récupérées/an, retour x4,5
 - PME IT (90 pers.) : +12% temps facturable, −12% délais, turn-over en baisse
 

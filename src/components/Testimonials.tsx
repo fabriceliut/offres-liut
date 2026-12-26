@@ -5,7 +5,7 @@ import IndexLabel from './IndexLabel';
 const TESTIMONIALS = [
   {
     quote: "Un process terrain passé de 48h à 20 minutes par intervention. Fabrice a compris nos flux en 2 jours et a simplifié ce qui nous bloquait depuis des mois.",
-    author: 'BDR Therma',
+    author: 'BDR Thermea',
     company: 'Industrie thermique',
     result: '48h → 20 min/intervention',
   },

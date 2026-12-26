@@ -23,8 +23,8 @@ const ENTRY_POINTS = [
     num: '02',
     label: 'Vous voulez comprendre le système',
     title: 'Diagnostic Flux & Leviers',
-    desc: 'On cartographie les flux, chiffre les leviers et vous donne une décision claire sur ce qu’il faut structurer en premier.',
-    meta: '2–3 semaines · forfait fixe',
+    desc: 'Une mission de valeur, qui peut être un premier pas : on cartographie les flux, chiffre les leviers et vous donne une décision claire sur ce qu’il faut structurer en premier.',
+    meta: '2–3 semaines · sur cadrage',
     to: '/diagnostic',
     featured: false,
     cta: 'Voir les leviers',
@@ -102,7 +102,7 @@ export default function OfferPMI() {
             <div className="max-w-2xl mb-12">
               <IndexLabel text="01 — Choisir son point de départ" />
               <h2 id="parcours-title" className="mt-5 mb-4" style={{ color: 'var(--text)' }}>Vous n’avez pas besoin de tout transformer pour commencer.</h2>
-              <p>Deux portes d’entrée. Une même logique : partir d’un problème réel, rendre visible ce qui bloque, puis décider de la suite sur des faits.</p>
+              <p>Une porte d’entrée à prix ferme, et une mission de valeur pour voir l’ensemble. Une même logique : partir d’un problème réel, rendre visible ce qui bloque, puis décider de la suite sur des faits.</p>
             </div>
             <div className="grid md:grid-cols-2 gap-5">
               {ENTRY_POINTS.map((entry) => (
