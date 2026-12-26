@@ -128,8 +128,8 @@ export default function DirigeantSection() {
               </div>
               <div className="hidden sm:block" style={{ width: '1px', background: 'var(--border)', alignSelf: 'stretch' }} aria-hidden="true" />
               <div className="text-center">
-                <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--success)' }}>13 000€</div>
-                <div style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>investissement</div>
+                <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--primary)' }}>Sur cadrage</div>
+                <div style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>investissement, chiffré à la valeur</div>
               </div>
             </div>
             <Link
